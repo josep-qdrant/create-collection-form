@@ -10,7 +10,7 @@ export const elements = {
         name: "dimensions",
         required: true,
         // The sizes common embedding models output. Any other size is entered as a custom one.
-        options: [256, 384, 512, 768, 1024, 1536, 3072, 4096],
+        options: [96, 128, 256, 384, 512, 768, 1024, 1536, 2048, 3072, 4096],
         max: 65536,
       },
       {
